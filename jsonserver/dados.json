@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "email": "rafael@gmail.com",
+      "password": "$2a$10$GNIgkc2UGWnYMvKP/T7Lle.3o8h05Relz46pczRI0afzoVYHoohWq",
+      "nome": "Rafael Colombo",
+      "permissoes": "admin",
+      "id": 1
+    },
+    {
+      "email": "joao@gmail.com",
+      "password": "$2a$10$jbz1W5BjC1YpzJIjrT5RCuhVUo2yEA1XSP3IPfPMZIv7vREML8x8G",
+      "nome": "Joao Guilherme",
+      "permissoes": "visitante",
+      "id": 2
+    }
+  ]
+}
