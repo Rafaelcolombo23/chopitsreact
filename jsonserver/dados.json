@@ -13,6 +13,60 @@
       "nome": "Joao Guilherme",
       "permissoes": "visitante",
       "id": 2
+    },
+    {
+      "email": "pedro@gmail.com",
+      "password": "$2a$10$C2DOL7bRFj2bUV3yBTdRsOde5Dy3iXhNaFtCyL426VYvIehnHk5yO",
+      "nome": "Pedro",
+      "permissoes": "colaborador",
+      "id": 3
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nomeCompleto": "Ana Paula Lima",
+      "cpf": "12345678901",
+      "dataNascimento": "1992-04-15",
+      "email": "ana.lima@example.com",
+      "telefone": "(11) 91234-5678",
+      "logradouro": "Rua das Flores",
+      "numero": "245",
+      "complemento": "Apto 32",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "estado": "SP",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "nomeCompleto": "Marcos Vinicius Alves",
+      "cpf": "98765432100",
+      "dataNascimento": "1987-09-02",
+      "email": "marcos.alves@example.com",
+      "telefone": "(21) 99876-5432",
+      "logradouro": "Av. Atlântica",
+      "numero": "1500",
+      "complemento": "",
+      "bairro": "Copacabana",
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ",
+      "userId": 1
+    },
+    {
+      "nomeCompleto": "Ana Paula",
+      "cpf": "12012021021",
+      "dataNascimento": "2012-12-12",
+      "email": "ana@gmail.com",
+      "telefone": "44991452345",
+      "logradouro": "rua 2",
+      "numero": "202",
+      "complemento": "sala 2",
+      "bairro": "centro",
+      "cidade": "Douradina",
+      "estado": "PR",
+      "userId": 3,
+      "id": 3
     }
   ]
 }
